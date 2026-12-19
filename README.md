@@ -1,4 +1,4 @@
-<p align="center">https://skid.solutions/</p>
+<p align="center">https://discord.gg/skid-solutions/</p>
 
 <p align="center">
   <img src="assets/ss.png" alt="Skid Solutions Banner" width="350" />
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/AEwatvnvSf">Discord</a>
+  <a href="https://discord.gg/skid-solutions/">Discord</a>
 </p>
 
 <p align="center">
